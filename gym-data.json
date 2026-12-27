@@ -1,0 +1,383 @@
+{
+  "updated": "2026-12-22",
+  "currency": "USD",
+  "usAverageMonthly": 58.0,
+  "chains": [
+    {
+      "id": "planet-fitness",
+      "name": "Planet Fitness",
+      "category": "Budget",
+      "url": "/planet-fitness-membership-prices/",
+      "cancelUrl": "/cancel-planet-fitness-membership/",
+      "tiers": [
+        { "label": "Classic (Single Club)", "monthly": 15.0, "enrollment": 1.0, "annualFee": 49.0, "contractMonths": 0 },
+        { "label": "PF Black Card (All Clubs)", "monthly": 24.99, "enrollment": 1.0, "annualFee": 49.0, "contractMonths": 12 }
+      ],
+      "dayPass": 20,
+      "dayPassNote": "$20 walk-in where offered; 1-day free digital pass once per 90 days",
+      "freeTrial": "1 Day",
+      "trialDays": 1,
+      "nationwideAccess": "PF Black Card (2,700+ clubs)",
+      "silverSneakers": "Select clubs (Renew Active & SilverSneakers vary by franchise)",
+      "onlineCancel": "Yes (nationwide portal + club/mail fallback)",
+      "cancelNotice": "By 10th of month (for 17th draft)"
+    },
+    {
+      "id": "crunch-fitness",
+      "name": "Crunch Fitness",
+      "category": "Budget",
+      "url": "/crunch-fitness-membership-prices/",
+      "cancelUrl": "/cancel-crunch-fitness-membership/",
+      "tiers": [
+        { "label": "Base (Single Club)", "monthly": 11.99, "enrollment": 1.0, "annualFee": 69.99, "contractMonths": 12 },
+        { "label": "Peak (Classes + Multi-Club)", "monthly": 24.99, "enrollment": 1.0, "annualFee": 69.99, "contractMonths": 0 },
+        { "label": "Peak Results (HIITZone + Guests)", "monthly": 32.99, "enrollment": 1.0, "annualFee": 69.99, "contractMonths": 0 }
+      ],
+      "dayPass": 18,
+      "dayPassNote": "$15-$20 drop-in; local residents get free 1-to-3 day pass",
+      "freeTrial": "1-3 Days",
+      "trialDays": 3,
+      "nationwideAccess": "Peak Results (Essential clubs)",
+      "silverSneakers": "Participates at many franchise clubs",
+      "onlineCancel": "Select franchises / CA & NY",
+      "cancelNotice": "30 days written notice"
+    },
+    {
+      "id": "eos-fitness",
+      "name": "EōS Fitness",
+      "category": "Budget",
+      "url": "/eos-fitness-prices/",
+      "cancelUrl": "/how-to-cancel-any-gym-membership/",
+      "tiers": [
+        { "label": "Will Do (Base)", "monthly": 9.99, "enrollment": 49.0, "annualFee": 59.99, "contractMonths": 0 },
+        { "label": "Will Crush (All Clubs + Pool)", "monthly": 24.99, "enrollment": 19.0, "annualFee": 59.99, "contractMonths": 0 },
+        { "label": "Will Power (Guests + Recovery)", "monthly": 32.99, "enrollment": 0.0, "annualFee": 59.99, "contractMonths": 0 }
+      ],
+      "dayPass": 20,
+      "dayPassNote": "$20 single visit; 7-day complimentary trial for local residents",
+      "freeTrial": "7 Days",
+      "trialDays": 7,
+      "nationwideAccess": "Will Crush & Will Power (150+ clubs)",
+      "silverSneakers": "Most locations accept SilverSneakers & Renew Active",
+      "onlineCancel": "Yes via ABC Fitness portal / web form",
+      "cancelNotice": "30 days prior to billing date"
+    },
+    {
+      "id": "blink-fitness",
+      "name": "Blink Fitness",
+      "category": "Budget",
+      "url": "/blink-fitness-membership-prices/",
+      "cancelUrl": "/how-to-cancel-any-gym-membership/",
+      "tiers": [
+        { "label": "Gray (Home Club)", "monthly": 15.0, "enrollment": 1.0, "annualFee": 59.99, "contractMonths": 0 },
+        { "label": "Blue (Regional Clubs)", "monthly": 27.0, "enrollment": 1.0, "annualFee": 59.99, "contractMonths": 0 },
+        { "label": "Green (All Clubs + Guest)", "monthly": 35.0, "enrollment": 1.0, "annualFee": 59.99, "contractMonths": 0 }
+      ],
+      "dayPass": 20,
+      "dayPassNote": "$20 walk-in pass; 1-day free digital trial available online",
+      "freeTrial": "1 Day",
+      "trialDays": 1,
+      "nationwideAccess": "Green (NY/NJ/PA/MA/CA/TX hubs)",
+      "silverSneakers": "Limited clubs (verify locally post-PureGym transition)",
+      "onlineCancel": "Yes (member portal / email in NY & CA)",
+      "cancelNotice": "30-45 days depending on plan"
+    },
+    {
+      "id": "vasa-fitness",
+      "name": "VASA Fitness",
+      "category": "Budget",
+      "url": "/vasa-fitness-prices/",
+      "cancelUrl": "/how-to-cancel-any-gym-membership/",
+      "tiers": [
+        { "label": "Basic", "monthly": 14.99, "enrollment": 20.0, "annualFee": 59.99, "contractMonths": 0 },
+        { "label": "Fitness (Pool + Turf + All Clubs)", "monthly": 27.99, "enrollment": 0.0, "annualFee": 59.99, "contractMonths": 0 },
+        { "label": "Studio (STUDIO RED + Recovery)", "monthly": 44.99, "enrollment": 0.0, "annualFee": 59.99, "contractMonths": 0 }
+      ],
+      "dayPass": 15,
+      "dayPassNote": "$15 walk-in day pass; 3-day free local guest trial",
+      "freeTrial": "3 Days",
+      "trialDays": 3,
+      "nationwideAccess": "Fitness & Studio (60+ Mountain/Midwest clubs)",
+      "silverSneakers": "Widely accepted at Basic level",
+      "onlineCancel": "Yes via member portal",
+      "cancelNotice": "30 days written/portal notice"
+    },
+    {
+      "id": "chuze-fitness",
+      "name": "Chuze Fitness",
+      "category": "Budget",
+      "url": "/chuze-fitness-prices/",
+      "cancelUrl": "/how-to-cancel-any-gym-membership/",
+      "tiers": [
+        { "label": "Basic (Single Club)", "monthly": 9.99, "enrollment": 29.0, "annualFee": 59.99, "contractMonths": 12 },
+        { "label": "Premium (All Clubs + Classes)", "monthly": 24.99, "enrollment": 1.0, "annualFee": 59.99, "contractMonths": 0 },
+        { "label": "More / Max (Recovery + Team Training)", "monthly": 42.99, "enrollment": 1.0, "annualFee": 59.99, "contractMonths": 0 }
+      ],
+      "dayPass": 15,
+      "dayPassNote": "$15 walk-in day pass; 7-day free trial for local residents",
+      "freeTrial": "7 Days",
+      "trialDays": 7,
+      "nationwideAccess": "Premium & Max (60+ CA, AZ, CO, NM, TX, FL, GA clubs)",
+      "silverSneakers": "Yes (SilverSneakers, Renew Active & Active&Fit Direct)",
+      "onlineCancel": "Yes via member portal / web form",
+      "cancelNotice": "30 days notice (or $58 early buyout on 12-mo Basic)"
+    },
+    {
+      "id": "la-fitness",
+      "name": "LA Fitness",
+      "category": "Mid-Tier",
+      "url": "/la-fitness-membership-prices/",
+      "cancelUrl": "/cancel-la-fitness-membership/",
+      "tiers": [
+        { "label": "Classic (Single Club)", "monthly": 39.99, "enrollment": 75.0, "annualFee": 59.0, "contractMonths": 0 },
+        { "label": "Premier (Multi-Club + Guests)", "monthly": 49.99, "enrollment": 49.0, "annualFee": 59.0, "contractMonths": 0 }
+      ],
+      "dayPass": 20,
+      "dayPassNote": "$20 single-day pass; free 3-day online guest voucher (local ID)",
+      "freeTrial": "3 Days",
+      "trialDays": 3,
+      "nationwideAccess": "Premier (700+ LA Fitness & Esporta)",
+      "silverSneakers": "Yes (most US clubs + Active&Fit)",
+      "onlineCancel": "CA/NY online; other states printable form + mail/in-club",
+      "cancelNotice": "5 business days before next draft"
+    },
+    {
+      "id": "24-hour-fitness",
+      "name": "24 Hour Fitness",
+      "category": "Mid-Tier",
+      "url": "/24-hour-fitness-prices/",
+      "cancelUrl": "/how-to-cancel-any-gym-membership/",
+      "tiers": [
+        { "label": "Silver (Local Club)", "monthly": 24.99, "enrollment": 0.0, "annualFee": 59.99, "contractMonths": 0 },
+        { "label": "Gold (Regional Multi-Club)", "monthly": 34.99, "enrollment": 0.0, "annualFee": 59.99, "contractMonths": 0 },
+        { "label": "Platinum (All Clubs + Guests)", "monthly": 44.99, "enrollment": 0.0, "annualFee": 59.99, "contractMonths": 0 }
+      ],
+      "dayPass": 25,
+      "dayPassNote": "$20-$25 walk-in day pass; 3-day free digital pass",
+      "freeTrial": "3 Days",
+      "trialDays": 3,
+      "nationwideAccess": "Platinum (260+ US clubs)",
+      "silverSneakers": "Accepted at participating clubs (verify status)",
+      "onlineCancel": "Yes via my24.24hourfitness.com",
+      "cancelNotice": "5+ days before billing cycle"
+    },
+    {
+      "id": "anytime-fitness",
+      "name": "Anytime Fitness",
+      "category": "Mid-Tier",
+      "url": "/anytime-fitness-membership-cost/",
+      "cancelUrl": "/cancel-anytime-fitness-membership/",
+      "tiers": [
+        { "label": "24-Month Agreement (24/7 Access)", "monthly": 44.99, "enrollment": 49.0, "annualFee": 49.99, "contractMonths": 24 },
+        { "label": "12-Month Agreement (24/7 Access)", "monthly": 52.99, "enrollment": 49.0, "annualFee": 49.99, "contractMonths": 12 }
+      ],
+      "dayPass": 15,
+      "dayPassNote": "$15-$20 staffed-hours pass; 7-day local resident trial",
+      "freeTrial": "7 Days",
+      "trialDays": 7,
+      "nationwideAccess": "All plans after 30 days (5,000+ global clubs)",
+      "silverSneakers": "Yes at majority of US franchises",
+      "onlineCancel": "Rarely (franchise-specific written notice)",
+      "cancelNotice": "30 days after contract term ends"
+    },
+    {
+      "id": "golds-gym",
+      "name": "Gold's Gym",
+      "category": "Mid-Tier",
+      "url": "/golds-gym-membership-prices/",
+      "cancelUrl": "/how-to-cancel-any-gym-membership/",
+      "tiers": [
+        { "label": "Essential (Single Club)", "monthly": 29.99, "enrollment": 49.0, "annualFee": 59.99, "contractMonths": 12 },
+        { "label": "Plus / Multi-Club", "monthly": 44.99, "enrollment": 49.0, "annualFee": 59.99, "contractMonths": 12 }
+      ],
+      "dayPass": 20,
+      "dayPassNote": "$20-$25 walk-in ($35 Venice Mecca); 7-day local trial",
+      "freeTrial": "7 Days",
+      "trialDays": 7,
+      "nationwideAccess": "Travel Pass (14 visits/yr across franchises)",
+      "silverSneakers": "Select franchise locations",
+      "onlineCancel": "Corporate portal or home franchise mail",
+      "cancelNotice": "30 days written notice"
+    },
+    {
+      "id": "snap-fitness",
+      "name": "Snap Fitness",
+      "category": "Mid-Tier",
+      "url": "/snap-fitness-membership-prices/",
+      "cancelUrl": "/how-to-cancel-any-gym-membership/",
+      "tiers": [
+        { "label": "12-Month Commitment (24/7 Access)", "monthly": 44.95, "enrollment": 49.0, "annualFee": 0.0, "contractMonths": 12 },
+        { "label": "Month-to-Month (24/7 Access)", "monthly": 54.95, "enrollment": 69.0, "annualFee": 0.0, "contractMonths": 0 }
+      ],
+      "dayPass": 15,
+      "dayPassNote": "$15-$20 staffed-hours pass; 3-to-7 day local resident trial",
+      "freeTrial": "3-7 Days",
+      "trialDays": 7,
+      "nationwideAccess": "Global 24/7 reciprocity across 1,000+ clubs",
+      "silverSneakers": "Yes at many US franchises (+ Active&Fit Direct)",
+      "onlineCancel": "Home club email/portal (varies by franchise)",
+      "cancelNotice": "30 days written notice"
+    },
+    {
+      "id": "ymca",
+      "name": "YMCA",
+      "category": "Community",
+      "url": "/ymca-membership-cost/",
+      "cancelUrl": "/how-to-cancel-any-gym-membership/",
+      "tiers": [
+        { "label": "Adult Individual (26-64)", "monthly": 65.0, "enrollment": 50.0, "annualFee": 0.0, "contractMonths": 0 },
+        { "label": "Household / Family (2 Adults + Kids)", "monthly": 112.0, "enrollment": 50.0, "annualFee": 0.0, "contractMonths": 0 },
+        { "label": "Senior Individual (65+)", "monthly": 54.0, "enrollment": 25.0, "annualFee": 0.0, "contractMonths": 0 }
+      ],
+      "dayPass": 20,
+      "dayPassNote": "$15-$25 guest pass with photo ID; 1-3 free visits via referral",
+      "freeTrial": "1 Visit (Varies)",
+      "trialDays": 1,
+      "nationwideAccess": "Nationwide Membership (2,600+ Ys)",
+      "silverSneakers": "Yes at 90%+ of US branches ($0/mo)",
+      "onlineCancel": "Yes at most metro associations / email",
+      "cancelNotice": "15-30 days prior to draft"
+    },
+    {
+      "id": "orangetheory",
+      "name": "Orangetheory Fitness",
+      "category": "Boutique",
+      "url": "/orangetheory-membership-prices/",
+      "cancelUrl": "/how-to-cancel-any-gym-membership/",
+      "tiers": [
+        { "label": "Basic (4 Classes/Mo)", "monthly": 89.0, "enrollment": 0.0, "annualFee": 0.0, "contractMonths": 0 },
+        { "label": "Elite (8 Classes/Mo)", "monthly": 129.0, "enrollment": 0.0, "annualFee": 0.0, "contractMonths": 0 },
+        { "label": "Premier (Unlimited Classes)", "monthly": 179.0, "enrollment": 0.0, "annualFee": 0.0, "contractMonths": 0 }
+      ],
+      "dayPass": 28,
+      "dayPassNote": "$28-$38 drop-in class; 1st class free for local residents",
+      "freeTrial": "1 Free Class",
+      "trialDays": 1,
+      "nationwideAccess": "Yes (surcharge at select high-rent metros)",
+      "silverSneakers": "No (select health plans offer One Pass)",
+      "onlineCancel": "In-app / online form + home studio confirmation",
+      "cancelNotice": "30 days before bill date"
+    },
+    {
+      "id": "club-pilates",
+      "name": "Club Pilates",
+      "category": "Boutique",
+      "url": "/club-pilates-membership-prices/",
+      "cancelUrl": "/how-to-cancel-any-gym-membership/",
+      "tiers": [
+        { "label": "4-Pack (4 Reformer Classes/Mo)", "monthly": 109.0, "enrollment": 59.0, "annualFee": 0.0, "contractMonths": 3 },
+        { "label": "8-Pack (8 Reformer Classes/Mo)", "monthly": 189.0, "enrollment": 59.0, "annualFee": 0.0, "contractMonths": 3 },
+        { "label": "Unlimited (Home Studio)", "monthly": 239.0, "enrollment": 59.0, "annualFee": 0.0, "contractMonths": 3 }
+      ],
+      "dayPass": 39,
+      "dayPassNote": "$35-$45 single reformer class; 30-min Free Intro class",
+      "freeTrial": "1 Intro Class (30m)",
+      "trialDays": 1,
+      "nationwideAccess": "Passport tier only ($279-$329/mo)",
+      "silverSneakers": "Limited (some studios accept One Pass / Renew Active 4-pack)",
+      "onlineCancel": "Email / web form to home studio",
+      "cancelNotice": "30 days after 3-month minimum"
+    },
+    {
+      "id": "f45-training",
+      "name": "F45 Training",
+      "category": "Boutique",
+      "url": "/f45-membership-prices/",
+      "cancelUrl": "/how-to-cancel-any-gym-membership/",
+      "tiers": [
+        { "label": "8 Classes/Mo (2x/Wk)", "monthly": 149.0, "enrollment": 0.0, "annualFee": 0.0, "contractMonths": 0 },
+        { "label": "Unlimited (6-12 Mo Commitment)", "monthly": 179.0, "enrollment": 0.0, "annualFee": 0.0, "contractMonths": 6 },
+        { "label": "Unlimited (Month-to-Month Metro)", "monthly": 239.0, "enrollment": 0.0, "annualFee": 0.0, "contractMonths": 0 }
+      ],
+      "dayPass": 35,
+      "dayPassNote": "$35 single drop-in; 7-day intro trial ($7-$25) for locals",
+      "freeTrial": "Intro Trial ($7-$25)",
+      "trialDays": 7,
+      "nationwideAccess": "F45 Passport (up to 6 visits/mo at non-home studios)",
+      "silverSneakers": "No (One Pass Select Elite offers 6 classes/mo at select studios)",
+      "onlineCancel": "Email or Mindbody form to home studio",
+      "cancelNotice": "30 days written notice"
+    },
+    {
+      "id": "solidcore",
+      "name": "[solidcore]",
+      "category": "Boutique",
+      "url": "/solidcore-membership-prices/",
+      "cancelUrl": "/how-to-cancel-any-gym-membership/",
+      "tiers": [
+        { "label": "4 Classes/Mo (Committed+ 12-Mo)", "monthly": 109.0, "enrollment": 0.0, "annualFee": 0.0, "contractMonths": 12 },
+        { "label": "8 Classes/Mo (Committed+ 12-Mo)", "monthly": 195.0, "enrollment": 0.0, "annualFee": 0.0, "contractMonths": 12 },
+        { "label": "Unlimited (Committed+ 12-Mo)", "monthly": 299.0, "enrollment": 0.0, "annualFee": 0.0, "contractMonths": 12 },
+        { "label": "Unlimited (Month-to-Month)", "monthly": 389.0, "enrollment": 0.0, "annualFee": 0.0, "contractMonths": 0 }
+      ],
+      "dayPass": 42,
+      "dayPassNote": "$36-$46 single class; 2-week unlimited intro (~$99-$129)",
+      "freeTrial": "Paid Intro Pack",
+      "trialDays": 0,
+      "nationwideAccess": "Unlimited Travel tier or class-pack cross-region tiering",
+      "silverSneakers": "No (One Pass Select Elite offers 5 classes/mo at select studios)",
+      "onlineCancel": "Online cancellation portal / member support ticket",
+      "cancelNotice": "30 days notice (after 6/12-mo Committed term)"
+    },
+    {
+      "id": "barrys",
+      "name": "Barry's",
+      "category": "Boutique",
+      "url": "/barrys-bootcamp-prices/",
+      "cancelUrl": "/how-to-cancel-any-gym-membership/",
+      "tiers": [
+        { "label": "8 Classes/Mo (Mid-Tier Metro)", "monthly": 260.0, "enrollment": 0.0, "annualFee": 0.0, "contractMonths": 0 },
+        { "label": "12 Classes/Mo (Standard/Metro)", "monthly": 335.0, "enrollment": 0.0, "annualFee": 0.0, "contractMonths": 0 },
+        { "label": "30 Classes/Mo (Unlimited Standard)", "monthly": 395.0, "enrollment": 0.0, "annualFee": 0.0, "contractMonths": 0 },
+        { "label": "30 Classes/Mo (NYC / SF Tier 1)", "monthly": 520.0, "enrollment": 0.0, "annualFee": 0.0, "contractMonths": 0 }
+      ],
+      "dayPass": 40,
+      "dayPassNote": "$34-$43 single Red Room class; First-Timer 3-Pack (~$75)",
+      "freeTrial": "3-Pack Intro ($75)",
+      "trialDays": 0,
+      "nationwideAccess": "Same or lower price-tier studios (tier surcharge in NYC/LA/SF)",
+      "silverSneakers": "No (ClassPass / select corporate wellness stipends)",
+      "onlineCancel": "Email / app support 14-30 days before 30-day autopay",
+      "cancelNotice": "30 days written notice"
+    },
+    {
+      "id": "lifetime-fitness",
+      "name": "Life Time",
+      "category": "Luxury",
+      "url": "/lifetime-fitness-membership-cost/",
+      "cancelUrl": "/how-to-cancel-any-gym-membership/",
+      "tiers": [
+        { "label": "Signature Standard Market", "monthly": 219.0, "enrollment": 199.0, "annualFee": 0.0, "contractMonths": 0 },
+        { "label": "Signature Premier Metro (NYC/CA)", "monthly": 319.0, "enrollment": 250.0, "annualFee": 0.0, "contractMonths": 0 }
+      ],
+      "dayPass": 50,
+      "dayPassNote": "$50-$75 single-day pass (limited availability; ResortPass pools)",
+      "freeTrial": "None (Member Guest Only)",
+      "trialDays": 0,
+      "nationwideAccess": "All clubs at or below home tier",
+      "silverSneakers": "Select clubs via One Pass / Renew Active (often waitlisted)",
+      "onlineCancel": "Yes via my.lifetime.life portal",
+      "cancelNotice": "30 days prior to 1st of month"
+    },
+    {
+      "id": "equinox",
+      "name": "Equinox",
+      "category": "Luxury",
+      "url": "/equinox-membership-cost/",
+      "cancelUrl": "/how-to-cancel-any-gym-membership/",
+      "tiers": [
+        { "label": "Single Club Select", "monthly": 240.0, "enrollment": 300.0, "annualFee": 0.0, "contractMonths": 12 },
+        { "label": "All Access (Regional/US)", "monthly": 315.0, "enrollment": 300.0, "annualFee": 0.0, "contractMonths": 12 },
+        { "label": "Destination (Hudson Yards + All)", "monthly": 390.0, "enrollment": 500.0, "annualFee": 0.0, "contractMonths": 12 }
+      ],
+      "dayPass": 60,
+      "dayPassNote": "$55-$75 only when accompanied by a current member",
+      "freeTrial": "None (Private Tour / Guest)",
+      "trialDays": 0,
+      "nationwideAccess": "All Access & Destination (105+ clubs)",
+      "silverSneakers": "No",
+      "onlineCancel": "Yes via Equinox online cancellation form after 12 mos",
+      "cancelNotice": "1-month cycle after 12-mo minimum"
+    }
+  ]
+}
